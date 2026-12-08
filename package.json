@@ -1,7 +1,7 @@
 {
-  "name": "joi-to-swagger",
-  "version": "6.2.0",
-  "description": "Conversion library for transforming joi schema objects into swagger / OpenApi OAS 3.1 schema definitions.",
+  "name": "@goodrequest/joi-to-swagger",
+  "version": "6.2.1",
+  "description": "Fork of joi-to-swagger with OpenAPI 3.1 null support: conversion library for transforming joi schema objects into swagger / OpenApi OAS 3.1 schema definitions.",
   "keywords": [
     "joi",
     "swagger",
@@ -32,6 +32,9 @@
   "dependencies": {
     "lodash": "^4.17.21"
   },
+  "peerDependencies": {
+    "joi": ">=17.1.1"
+  },
   "devDependencies": {
     "@joi/date": "^2.1.0",
     "eslint": "^7.32.0",
@@ -44,5 +47,9 @@
   },
   "engines": {
     "node": ">=10.0.0"
+  },
+  "homepage": "https://github.com/GoodRequest/joi-to-swagger#readme",
+  "bugs": {
+    "url": "https://github.com/GoodRequest/joi-to-swagger/issues"
   }
 }

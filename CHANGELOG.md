@@ -1,3 +1,8 @@
+6.2.1 / 2026-12-08
+==================
+  * first release of the GoodRequest fork as `@goodrequest/joi-to-swagger` (code identical to commit cea5393)
+  * OpenAPI 3.1 null support: `type: [<type>, 'null']` instead of `nullable: true`
+
 6.2.0 / 2022-12-10
 ==================
   * support usage of joi.ref() in min/max() with optionally setting .meta({ refValues: {...} })
