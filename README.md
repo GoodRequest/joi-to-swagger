@@ -10,7 +10,6 @@
 > Differences from upstream:
 > * **OpenAPI 3.1 null support** – `.allow(null)` / `.valid(..., null)` produce `type: ['<type>', 'null']`
 >   instead of the OAS 3.0 keyword `nullable: true`, which is not valid in OAS 3.1.
-> * `joi` is not declared as a peer dependency.
 >
 > To keep the original package name in code, install it under an alias:
 > `npm install joi-to-swagger@npm:@goodrequest/joi-to-swagger`

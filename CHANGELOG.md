@@ -2,7 +2,6 @@
 ==================
   * first release of the GoodRequest fork as `@goodrequest/joi-to-swagger` (code identical to commit cea5393)
   * OpenAPI 3.1 null support: `type: [<type>, 'null']` instead of `nullable: true`
-  * remove `joi` peer dependency
 
 6.2.0 / 2022-12-10
 ==================

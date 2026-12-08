@@ -32,6 +32,9 @@
   "dependencies": {
     "lodash": "^4.17.21"
   },
+  "peerDependencies": {
+    "joi": ">=17.1.1"
+  },
   "devDependencies": {
     "@joi/date": "^2.1.0",
     "eslint": "^7.32.0",
