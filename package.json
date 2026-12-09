@@ -1,6 +1,6 @@
 {
   "name": "@goodrequest/joi-to-swagger",
-  "version": "6.2.1",
+  "version": "6.2.2",
   "description": "Fork of joi-to-swagger with OpenAPI 3.1 null support: conversion library for transforming joi schema objects into swagger / OpenApi OAS 3.1 schema definitions.",
   "keywords": [
     "joi",
