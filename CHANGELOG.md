@@ -1,3 +1,7 @@
+6.2.2 / 2026-12-09
+==================
+  * first release published from GitHub Actions (no code changes)
+
 6.2.1 / 2026-12-08
 ==================
   * first release of the GoodRequest fork as `@goodrequest/joi-to-swagger` (code identical to commit cea5393)
